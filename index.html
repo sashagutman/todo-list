@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do List</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Sofadi+One&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css/todo-list.css">
+  <link rel="stylesheet" href="./style.css/popup.css">
+  <link rel="stylesheet" href="./style.css/index.css">
+</head>
+
+<body dir="ltr">
+  <div class="container">
+    <div class="todo__inner">
+
+      <h2 class="todo__title">
+        Todo List
+        <span class="todo__icon"><i class="bi bi-card-checklist"></i></span>
+      </h2>
+
+      <p class="todo__text">
+        The To-Do List helps you focus on what matters. Add tasks in seconds, edit as plans change, and check them off with a tap. Sort your day into simple steps and enjoy the small wins that keep you moving.
+      </p>
+
+      <form class="todo__form" id="form">
+        <label class="label" for="taskInput">Add a new task</label>
+        <div class="input-container">
+          <input id="taskInput" class="input" type="text" placeholder="What do you want to do today?" autocomplete="off" />
+          <div class="popup" id="popup">
+            <span class="popup-message"></span>
+            <div class="popup-arrow"></div>
+          </div>
+        </div>
+        <button id="button" class="todo__btn" type="submit">+ Add</button>
+      </form>
+
+      <div class="popup">
+        <span class="popup-message"></span>
+      </div>
+
+      <p id="emptyList" class="empty-list">
+        Your task list is empty
+        <img src="./img/note-2.png" alt="Empty list illustration">
+      </p>
+
+      <ul class="task-lists" id="taskLists">
+        <!-- populated via JS -->
+      </ul>
+
+    </div>
+  </div>
+
+  <script src="./main.js/todoList.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+.input-container{ 
+    position:relative; 
+    display:inline-block; 
+    width:100%; 
+    max-width:640px; 
+}
+
+.popup{
+  position:absolute; right:0; bottom:110%;
+  padding:10px 14px; font-size:14px;
+  background:rgb(255, 255, 255); 
+  color:rgb(11, 59, 92);
+  border:1px solid rgb(230, 238, 245); 
+  border-radius:12px;
+  box-shadow:0 12px 26px rgba(1,56,88,.1);
+  opacity:0; visibility:hidden; 
+  transform:translateY(6px);
+  transition:opacity .2s, transform .2s, visibility .2s;
+}
+.popup.show-popup{ 
+    opacity:1; 
+    visibility:visible; 
+    transform:translateY(0); 
+}
+
+.popup-arrow{
+  position:absolute; 
+  left:10px; 
+  bottom:-8px; 
+  width:0; 
+  height:0;
+  border-left:8px solid transparent; 
+  border-right:8px solid transparent; 
+  border-top:8px solid #ffffff;
+  filter: drop-shadow(0 -1px 0 #e6eef5);
+}

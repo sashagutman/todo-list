@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+i {
+    pointer-events: none;
+}
+
+body {
+    font-family: "Heebo", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    color: rgb(15, 23, 42);
+    min-height: 100dvh;
+    background-color: rgb(229, 231, 235, 0.2);
+}
